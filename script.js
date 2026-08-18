@@ -4,8 +4,8 @@ const verde = document.getElementById("verde");
 
 // cada etapa tem a luz que acende e quanto tempo ela fica acesa
 const ciclo = [
-    {luz: vermelho, tempo: 3000}, //vermelho: 3s
-    { luz: amarelo, tempo: 3000 }, //amarelo: 3s
+    {luz: vermelho, tempo: 6000}, //vermelho: 3s
+    { luz: amarelo, tempo: 6000 }, //amarelo: 3s
     { luz: verde, tempo: 3000 } //verde: 3s
 ];
 
